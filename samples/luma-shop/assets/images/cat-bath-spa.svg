@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Bath and spa scene">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/>
+      <stop offset="1" stop-color="#e6dfd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <rect x="0" y="350" width="600" height="100" fill="#e6dfd4"/>
+  <path d="M150 250 h300 a10 10 0 0 1 10 10 v40 a60 60 0 0 1 -60 60 h-200 a60 60 0 0 1 -60 -60 v-40 a10 10 0 0 1 10 -10 Z" fill="#fbf8f2" stroke="#d8cfc2" stroke-width="3"/>
+  <path d="M160 268 h280" stroke="#b08968" stroke-width="4" stroke-linecap="round"/>
+  <path d="M230 240 q10 -20 -6 -36 M300 240 q10 -22 -6 -40 M370 240 q10 -20 -6 -36" stroke="#c2a878" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="440" y="300" width="70" height="14" rx="6" fill="#3a332b"/>
+  <rect x="452" y="314" width="10" height="42" fill="#3a332b"/>
+  <rect x="488" y="314" width="10" height="42" fill="#3a332b"/>
+  <rect x="446" y="278" width="46" height="22" rx="6" fill="#fbf8f2"/>
+  <rect x="452" y="284" width="34" height="10" fill="#b08968"/>
+  <rect x="86" y="286" width="40" height="70" rx="6" fill="#b08968"/>
+  <path d="M106 286 q-26 -26 -4 -54 q28 24 4 54Z" fill="#8a9a7b"/>
+  <path d="M106 286 q22 -30 46 -32 q-14 34 -46 32Z" fill="#a7b597"/>
+</svg>

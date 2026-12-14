@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Serene Cotton Robe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f2"/>
+      <stop offset="1" stop-color="#f4efe7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="392" rx="170" ry="18" fill="#e6dfd4"/>
+  <path d="M300 96 l78 40 l30 118 l-40 12 l-14 -52 v178 h-108 v-178 l-14 52 l-40 -12 l30 -118 Z" fill="#fbf8f2" stroke="#e6dfd4" stroke-width="3"/>
+  <path d="M300 96 l-22 66 l22 30 l22 -30 Z" fill="#d8cfc2"/>
+  <path d="M278 162 l22 30 l-30 120 M322 162 l-22 30 l30 120" stroke="#b08968" stroke-width="4" fill="none"/>
+  <rect x="286" y="190" width="28" height="150" fill="#c2a878" opacity="0.35"/>
+  <path d="M252 268 h22 M326 268 h22" stroke="#b08968" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Textiles scene">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/>
+      <stop offset="1" stop-color="#e6dfd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <rect x="0" y="340" width="600" height="110" fill="#e6dfd4"/>
+  <rect x="150" y="300" width="300" height="34" rx="10" fill="#b08968"/>
+  <rect x="158" y="268" width="284" height="34" rx="10" fill="#c2a878"/>
+  <rect x="166" y="236" width="268" height="34" rx="10" fill="#d8cfc2"/>
+  <path d="M180 340 v-8 M220 340 v-8 M260 340 v-8 M300 340 v-8 M340 340 v-8 M380 340 v-8 M420 340 v-8" stroke="#3a332b" stroke-width="3"/>
+  <rect x="205" y="150" width="110" height="86" rx="18" fill="#8a9a7b"/>
+  <path d="M215 176 q45 -26 90 0" stroke="#a7b597" stroke-width="5" fill="none"/>
+  <rect x="350" y="120" width="96" height="116" rx="10" fill="#fbf8f2" stroke="#d8cfc2" stroke-width="3"/>
+  <path d="M366 160 h64 M366 182 h64 M366 204 h44" stroke="#b08968" stroke-width="4" stroke-linecap="round"/>
+  <path d="M470 236 q30 -70 40 -100" stroke="#3a332b" stroke-width="4" fill="none"/>
+  <path d="M440 236 h70 l-12 50 h-46 z" fill="#b08968"/>
+</svg>

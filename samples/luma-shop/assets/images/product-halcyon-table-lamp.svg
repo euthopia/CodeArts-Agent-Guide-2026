@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Halcyon Table Lamp">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f2"/>
+      <stop offset="1" stop-color="#f4efe7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c2a878" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#c2a878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="300" cy="210" r="150" fill="url(#glow)"/>
+  <ellipse cx="300" cy="380" rx="150" ry="20" fill="#e6dfd4"/>
+  <path d="M232 200 a68 68 0 0 1 136 0 z" fill="#b08968"/>
+  <ellipse cx="300" cy="200" rx="68" ry="10" fill="#c2a878"/>
+  <path d="M232 200 a68 68 0 0 1 136 0" stroke="#9d7a5c" stroke-width="3" fill="none"/>
+  <circle cx="300" cy="214" r="10" fill="#e8d5b0"/>
+  <rect x="296" y="220" width="8" height="96" fill="#3a332b"/>
+  <path d="M262 356 h76 l-10 22 h-56 z" fill="#3a332b"/>
+  <ellipse cx="300" cy="356" rx="38" ry="8" fill="#2c2721"/>
+</svg>

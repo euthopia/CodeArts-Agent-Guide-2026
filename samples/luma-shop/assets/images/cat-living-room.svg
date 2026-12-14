@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Living room scene">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/>
+      <stop offset="1" stop-color="#e6dfd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <path d="M120 300 Q120 150 230 150 Q340 150 340 300 Z" fill="#d8cfc2" opacity="0.7"/>
+  <rect x="0" y="330" width="600" height="120" fill="#e6dfd4"/>
+  <rect x="0" y="330" width="600" height="6" fill="#d8cfc2"/>
+  <rect x="150" y="238" width="260" height="86" rx="16" fill="#3a332b"/>
+  <rect x="164" y="252" width="110" height="44" rx="10" fill="#b08968"/>
+  <rect x="286" y="252" width="110" height="44" rx="10" fill="#c2a878"/>
+  <rect x="150" y="300" width="260" height="34" rx="10" fill="#2c2721"/>
+  <rect x="138" y="250" width="20" height="84" rx="10" fill="#2c2721"/>
+  <rect x="402" y="250" width="20" height="84" rx="10" fill="#2c2721"/>
+  <path d="M128 334 v24 M422 334 v24" stroke="#1f1b16" stroke-width="7" stroke-linecap="round"/>
+  <rect x="215" y="352" width="120" height="10" rx="5" fill="#b08968"/>
+  <rect x="228" y="362" width="94" height="48" rx="6" fill="#b08968"/>
+  <rect x="228" y="362" width="94" height="10" fill="#c2a878"/>
+  <path d="M470 330 v-70" stroke="#3a332b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M470 262 q-38 -8 -44 -46 q40 -2 44 46Z" fill="#8a9a7b"/>
+  <path d="M470 262 q38 -8 44 -46 q-40 -2 -44 46Z" fill="#a7b597"/>
+  <path d="M470 262 q-6 -50 0 -78 q14 40 0 78Z" fill="#8a9a7b"/>
+  <rect x="452" y="330" width="36" height="34" rx="6" fill="#b08968"/>
+</svg>

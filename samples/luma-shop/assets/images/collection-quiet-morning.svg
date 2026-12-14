@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 880" role="img" aria-label="The Quiet Morning collection">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/>
+      <stop offset="1" stop-color="#e6dfd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="880" fill="url(#bg)"/>
+  <circle cx="470" cy="200" r="120" fill="#c2a878" opacity="0.35"/>
+  <rect x="0" y="600" width="700" height="280" fill="#e6dfd4"/>
+  <rect x="0" y="600" width="700" height="7" fill="#d8cfc2"/>
+  <rect x="150" y="380" width="380" height="150" rx="24" fill="#fbf8f2" stroke="#d8cfc2" stroke-width="3"/>
+  <rect x="170" y="336" width="140" height="60" rx="18" fill="#ffffff" stroke="#e6dfd4" stroke-width="3"/>
+  <rect x="330" y="336" width="140" height="60" rx="18" fill="#ffffff" stroke="#e6dfd4" stroke-width="3"/>
+  <path d="M150 470 q190 40 380 0" stroke="#b08968" stroke-width="4" fill="none"/>
+  <rect x="150" y="530" width="380" height="70" rx="12" fill="#3a332b"/>
+  <rect x="200" y="600" width="16" height="40" fill="#2c2721"/>
+  <rect x="464" y="600" width="16" height="40" fill="#2c2721"/>
+  <rect x="560" y="470" width="60" height="130" rx="8" fill="#b08968"/>
+  <path d="M590 470 q-30 -30 -8 -66 q30 26 8 66Z" fill="#8a9a7b"/>
+  <path d="M590 470 q26 -34 56 -38 q-18 42 -56 38Z" fill="#a7b597"/>
+</svg>

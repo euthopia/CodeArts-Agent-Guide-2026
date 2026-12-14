@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luma Home — Considered pieces for a softer everyday</title>
+  <meta name="description" content="Luma Home is a premium home goods storefront offering living room, bedroom, kitchen, lighting, bath, decor, textiles and outdoor pieces — thoughtfully made, quietly refined." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div class="announcement-bar" id="announcement-bar">
+    <p>Complimentary shipping on orders over $150 &middot; Thoughtfully made, quietly refined</p>
+  </div>
+
+  <!-- Site header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#hero" aria-label="Luma Home — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M16 3v26M8 10l8-7 8 7M10 29c0-4 2.7-7 6-7s6 3 6 7"/>
+          </svg>
+        </span>
+        <span class="brand-name">Luma Home</span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav">
+        <ul class="nav-list">
+          <li><a href="#bestsellers">Shop</a></li>
+          <li><a href="#featured-categories">Categories</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#testimonials">Journal</a></li>
+          <li><a href="#values">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="utility">
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Account">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        </button>
+        <button class="icon-btn wishlist-btn" type="button" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+          <span class="wishlist-count" data-wishlist-count aria-live="polite">0</span>
+        </button>
+        <button class="icon-btn bag-btn" type="button" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 8h12l-1 13H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+          <span class="bag-count" data-cart-count aria-live="polite">0</span>
+        </button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Autumn Collection 2026</p>
+          <h1 class="hero-title">Considered pieces for a softer everyday.</h1>
+          <p class="hero-sub">Warm neutrals, natural materials, and forms that grow quieter with time. Furnish a home that feels unhurried — one thoughtful object at a time.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#bestsellers">Explore the collection</a>
+            <a class="link-arrow" href="#values">Our philosophy <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>12 yrs</dt><dd>of quiet craftsmanship</dd></div>
+            <div><dt>40k+</dt><dd>homes furnished</dd></div>
+            <div><dt>100%</dt><dd>responsibly sourced</dd></div>
+          </dl>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/hero.svg" alt="A warm living room with a linen sofa, archway and potted plant" width="800" height="900" />
+          <div class="hero-badge">
+            <span class="hero-badge-label">Featured</span>
+            <span class="hero-badge-value">The Aria Linen Sofa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured categories -->
+    <section class="section categories" id="featured-categories">
+      <div class="section-head">
+        <p class="eyebrow">Browse by room</p>
+        <h2 class="section-title">Every corner, thoughtfully considered</h2>
+        <p class="section-lead">Eight collections that move together — from the living room to the garden.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#bestsellers" data-category="living-room">
+          <img src="assets/images/cat-living-room.svg" alt="Living room" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Living Room</h3>
+            <p>Sink-in comfort, quietly refined.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="bedroom">
+          <img src="assets/images/cat-bedroom.svg" alt="Bedroom" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Bedroom</h3>
+            <p>Rest, elevated to a ritual.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="kitchen-dining">
+          <img src="assets/images/cat-kitchen-dining.svg" alt="Kitchen and dining" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Kitchen &amp; Dining</h3>
+            <p>Everyday meals, made occasion.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="lighting">
+          <img src="assets/images/cat-lighting.svg" alt="Lighting" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Lighting</h3>
+            <p>Warm light, considered forms.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="bath-spa">
+          <img src="assets/images/cat-bath-spa.svg" alt="Bath and spa" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Bath &amp; Spa</h3>
+            <p>A private, daily escape.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="decor-accents">
+          <img src="assets/images/cat-decor-accents.svg" alt="Decor and accents" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Decor &amp; Accents</h3>
+            <p>The finishing gestures.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="textiles">
+          <img src="assets/images/cat-textiles.svg" alt="Textiles" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Textiles</h3>
+            <p>Layers that soften a room.</p>
+          </div>
+        </a>
+        <a class="category-card" href="#bestsellers" data-category="outdoor-garden">
+          <img src="assets/images/cat-outdoor-garden.svg" alt="Outdoor and garden" width="600" height="450" loading="lazy" />
+          <div class="category-body">
+            <h3>Outdoor &amp; Garden</h3>
+            <p>Open-air living, indoor ease.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="section bestsellers" id="bestsellers">
+      <div class="section-head">
+        <p class="eyebrow">The edit</p>
+        <h2 class="section-title">Bestselling pieces</h2>
+        <p class="section-lead">The objects our community returns to again and again.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter products by category">
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="living-room" aria-pressed="false">Living Room</button>
+        <button class="chip" type="button" data-filter="bedroom" aria-pressed="false">Bedroom</button>
+        <button class="chip" type="button" data-filter="kitchen-dining" aria-pressed="false">Kitchen &amp; Dining</button>
+        <button class="chip" type="button" data-filter="lighting" aria-pressed="false">Lighting</button>
+        <button class="chip" type="button" data-filter="bath-spa" aria-pressed="false">Bath &amp; Spa</button>
+        <button class="chip" type="button" data-filter="decor-accents" aria-pressed="false">Decor &amp; Accents</button>
+        <button class="chip" type="button" data-filter="textiles" aria-pressed="false">Textiles</button>
+        <button class="chip" type="button" data-filter="outdoor-garden" aria-pressed="false">Outdoor &amp; Garden</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-product data-category="living-room">
+          <div class="product-media">
+            <img src="assets/images/product-aria-linen-sofa.svg" alt="Aria Linen Sofa" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="aria-linen-sofa" data-wishlist-name="Aria Linen Sofa" aria-pressed="false" aria-label="Save Aria Linen Sofa to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+            <span class="product-tag">Bestseller</span>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Living Room</p>
+            <h3 class="product-name">Aria Linen Sofa</h3>
+            <p class="product-tagline">Sink in. Stay a while.</p>
+            <p class="product-desc">Soft, stonewashed linen wraps a deep, generous seat and a low, easy frame. The cushions give a little more each time you sit, and the fabric only grows warmer with the years. Made for long evenings and slow, unhurried mornings at home.</p>
+            <div class="product-foot">
+              <span class="product-price">$1,890</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="living-room">
+          <div class="product-media">
+            <img src="assets/images/product-marlow-oak-coffee-table.svg" alt="Marlow Oak Coffee Table" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="marlow-oak-coffee-table" data-wishlist-name="Marlow Oak Coffee Table" aria-pressed="false" aria-label="Save Marlow Oak Coffee Table to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Living Room</p>
+            <h3 class="product-name">Marlow Oak Coffee Table</h3>
+            <p class="product-tagline">Warm oak, quiet proportions.</p>
+            <p class="product-desc">Solid oak with a soft matte finish and gently rounded edges. The grain shifts in the light through the day, so it never feels the same twice. A calm anchor for books, a cup, and a few slow minutes of the day.</p>
+            <div class="product-foot">
+              <span class="product-price">$640</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="bedroom">
+          <div class="product-media">
+            <img src="assets/images/product-cloud-nine-duvet-set.svg" alt="Cloud Nine Duvet Set" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="cloud-nine-duvet-set" data-wishlist-name="Cloud Nine Duvet Set" aria-pressed="false" aria-label="Save Cloud Nine Duvet Set to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Bedroom</p>
+            <h3 class="product-name">Cloud Nine Duvet Set</h3>
+            <p class="product-tagline">Light as a held breath.</p>
+            <p class="product-desc">A cloud-soft duvet in breathable cotton that settles lightly over the bed. It keeps you warm without weight, and softens further with each wash. The kind of bedding that makes the bed the best part of the day.</p>
+            <div class="product-foot">
+              <span class="product-price">$220</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="lighting">
+          <div class="product-media">
+            <img src="assets/images/product-halcyon-table-lamp.svg" alt="Halcyon Table Lamp" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="halcyon-table-lamp" data-wishlist-name="Halcyon Table Lamp" aria-pressed="false" aria-label="Save Halcyon Table Lamp to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+            <span class="product-tag">New</span>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Lighting</p>
+            <h3 class="product-name">Halcyon Table Lamp</h3>
+            <p class="product-tagline">A warm, steady glow.</p>
+            <p class="product-desc">A sculptural lamp with a simple form and a soft, flattering light. It warms the corner of a room without taking it over, and reads as calm whether on or off. One considered light can change how an evening feels.</p>
+            <div class="product-foot">
+              <span class="product-price">$185</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="kitchen-dining">
+          <div class="product-media">
+            <img src="assets/images/product-terra-stoneware-dinner-set.svg" alt="Terra Stoneware Dinner Set" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="terra-stoneware-dinner-set" data-wishlist-name="Terra Stoneware Dinner Set" aria-pressed="false" aria-label="Save Terra Stoneware Dinner Set to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Kitchen &amp; Dining</p>
+            <h3 class="product-name">Terra Stoneware Dinner Set</h3>
+            <p class="product-tagline">Everyday meals, made an occasion.</p>
+            <p class="product-desc">Hand-finished stoneware in warm, earthy glazes that feel good to hold. Each piece carries small variations from the maker's hand, so no two are quite alike. Set the table for a quiet weeknight supper or a long gathering of friends.</p>
+            <div class="product-foot">
+              <span class="product-price">$145</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="bath-spa">
+          <div class="product-media">
+            <img src="assets/images/product-serene-cotton-robe.svg" alt="Serene Cotton Robe" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="serene-cotton-robe" data-wishlist-name="Serene Cotton Robe" aria-pressed="false" aria-label="Save Serene Cotton Robe to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Bath &amp; Spa</p>
+            <h3 class="product-name">Serene Cotton Robe</h3>
+            <p class="product-tagline">A quiet daily luxury.</p>
+            <p class="product-desc">Plush, absorbent cotton in a soft neutral tone that feels gentle against the skin. It wraps you warmly after a bath and dries quickly between uses. A small, everyday comfort that turns an ordinary routine into a quiet moment of pause.</p>
+            <div class="product-foot">
+              <span class="product-price">$95</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="textiles">
+          <div class="product-media">
+            <img src="assets/images/product-woven-jute-rug.svg" alt="Woven Jute Rug" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="woven-jute-rug" data-wishlist-name="Woven Jute Rug" aria-pressed="false" aria-label="Save Woven Jute Rug to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Textiles</p>
+            <h3 class="product-name">Woven Jute Rug</h3>
+            <p class="product-tagline">Natural texture underfoot.</p>
+            <p class="product-desc">A close-woven jute rug in warm, natural tones. Its quiet texture grounds a room and feels soft underfoot, softening a little more with each year of use. Simple and honest, it lays a warm foundation for the pieces around it.</p>
+            <div class="product-foot">
+              <span class="product-price">$320</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-product data-category="decor-accents">
+          <div class="product-media">
+            <img src="assets/images/product-solstice-ceramic-vase.svg" alt="Solstice Ceramic Vase" width="600" height="450" loading="lazy" />
+            <button class="wishlist-toggle" type="button" data-wishlist-toggle data-wishlist-id="solstice-ceramic-vase" data-wishlist-name="Solstice Ceramic Vase" aria-pressed="false" aria-label="Save Solstice Ceramic Vase to wishlist">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20.3 4.3 12.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.8.8.8-.8a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9L12 20.3Z"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-cat">Decor &amp; Accents</p>
+            <h3 class="product-name">Solstice Ceramic Vase</h3>
+            <p class="product-tagline">The quiet finishing touch.</p>
+            <p class="product-desc">A sculptural ceramic vase with a soft, matte glaze and a rounded, organic form. Empty, it holds a shelf on its own; with a single stem, it lifts a whole corner. The small gesture that makes a room feel finished.</p>
+            <div class="product-foot">
+              <span class="product-price">$78</span>
+              <button class="add-btn" type="button" data-add-to-cart>Add to bag</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Values / brand story -->
+    <section class="section values" id="values">
+      <div class="values-inner">
+        <div class="values-intro">
+          <p class="eyebrow">Why Luma</p>
+          <h2 class="section-title">Made slowly, meant to last</h2>
+          <p class="section-lead">We believe a home is assembled, not decorated — built from a few honest objects that reward attention over decades.</p>
+        </div>
+        <div class="value-grid">
+          <div class="value-card">
+            <span class="value-num">01</span>
+            <h3>Materials</h3>
+            <p>Solid oak, Belgian linen, and stoneware chosen for how they age — softening, not wearing out.</p>
+          </div>
+          <div class="value-card">
+            <span class="value-num">02</span>
+            <h3>Craft</h3>
+            <p>Made with small workshops whose hands we know. Every joint, seam, and glaze finished by hand.</p>
+          </div>
+          <div class="value-card">
+            <span class="value-num">03</span>
+            <h3>Sustainability</h3>
+            <p>Responsibly sourced, repairable, and shipped in plastic-free packaging that gives back to forests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="section collections" id="collections">
+      <div class="section-head">
+        <p class="eyebrow">Lookbook</p>
+        <h2 class="section-title">Rooms, composed</h2>
+        <p class="section-lead">Curated vignettes to inspire the way you live.</p>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card" href="#bestsellers">
+          <div class="collection-media">
+            <img src="assets/images/collection-quiet-morning.svg" alt="The Quiet Morning collection" width="700" height="880" loading="lazy" />
+          </div>
+          <div class="collection-body">
+            <h3>The Quiet Morning</h3>
+            <p>Bedroom &amp; Textiles &middot; 14 pieces</p>
+            <span class="link-arrow">Discover <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+        <a class="collection-card" href="#bestsellers">
+          <div class="collection-media">
+            <img src="assets/images/collection-golden-hour.svg" alt="Golden Hour collection" width="700" height="880" loading="lazy" />
+          </div>
+          <div class="collection-body">
+            <h3>Golden Hour</h3>
+            <p>Living &amp; Lighting &middot; 11 pieces</p>
+            <span class="link-arrow">Discover <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+        <a class="collection-card" href="#bestsellers">
+          <div class="collection-media">
+            <img src="assets/images/collection-earth-and-form.svg" alt="Earth and Form collection" width="700" height="880" loading="lazy" />
+          </div>
+          <div class="collection-body">
+            <h3>Earth &amp; Form</h3>
+            <p>Decor &amp; Kitchen &middot; 9 pieces</p>
+            <span class="link-arrow">Discover <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+      <div class="section-head">
+        <p class="eyebrow">From our community</p>
+        <h2 class="section-title">Loved in real homes</h2>
+      </div>
+      <div class="testimonial-grid">
+        <figure class="testimonial">
+          <blockquote>&ldquo;The Aria sofa is the first thing guests ask about. It looks even better a year in — the linen has softened beautifully.&rdquo;</blockquote>
+          <figcaption>
+            <span class="t-name">Elena M.</span>
+            <span class="t-meta">Copenhagen</span>
+          </figcaption>
+          <div class="t-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>&ldquo;Ordered the dinner set for a small supper club and never wanted anything else on the table. The glaze is warm and honest.&rdquo;</blockquote>
+          <figcaption>
+            <span class="t-name">Marcus T.</span>
+            <span class="t-meta">Portland</span>
+          </figcaption>
+          <div class="t-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>&ldquo;Everything arrives feeling considered — the packaging, the care notes, the weight of the pieces. It&rsquo;s the details.&rdquo;</blockquote>
+          <figcaption>
+            <span class="t-name">Priya R.</span>
+            <span class="t-meta">London</span>
+          </figcaption>
+          <div class="t-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter" id="newsletter">
+      <div class="newsletter-inner">
+        <div class="newsletter-copy">
+          <p class="eyebrow">Stay close</p>
+          <h2 class="section-title">Join the Luma letter</h2>
+          <p class="section-lead">Slow-living stories, early access to collections, and considered design notes — twice a month.</p>
+        </div>
+        <form class="newsletter-form" data-newsletter-form novalidate>
+          <div class="field-row">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email address" autocomplete="email" data-newsletter-email aria-describedby="newsletter-message" />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </div>
+          <p class="newsletter-message" id="newsletter-message" data-newsletter-message role="status" aria-live="polite"></p>
+          <p class="newsletter-fine">No spam. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#hero">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M16 3v26M8 10l8-7 8 7M10 29c0-4 2.7-7 6-7s6 3 6 7"/>
+            </svg>
+          </span>
+          <span class="brand-name">Luma Home</span>
+        </a>
+        <p>Considered pieces for a softer everyday. Made slowly, meant to last.</p>
+        <div class="social-links">
+          <a href="#site-footer" aria-label="Instagram">Instagram</a>
+          <a href="#site-footer" aria-label="Pinterest">Pinterest</a>
+          <a href="#site-footer" aria-label="Journal">Journal</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#featured-categories">All categories</a></li>
+          <li><a href="#bestsellers">Bestsellers</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#bestsellers">New arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#values">About us</a></li>
+          <li><a href="#values">Sustainability</a></li>
+          <li><a href="#testimonials">Journal</a></li>
+          <li><a href="#site-footer">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#site-footer">Shipping &amp; returns</a></li>
+          <li><a href="#site-footer">Care guide</a></li>
+          <li><a href="#site-footer">Contact</a></li>
+          <li><a href="track-order.html">Track your order</a></li>
+          <li><a href="#newsletter">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Luma Home. All rights reserved.</p>
+      <div class="payment-marks" aria-label="Accepted payment methods">
+        <span class="pay">VISA</span>
+        <span class="pay">MC</span>
+        <span class="pay">AMEX</span>
+        <span class="pay">Pay</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" data-toast role="status" aria-live="polite">Added to bag</div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

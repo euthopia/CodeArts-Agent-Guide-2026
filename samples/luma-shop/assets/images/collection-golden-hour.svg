@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 880" role="img" aria-label="Golden Hour collection">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6dfd4"/>
+      <stop offset="1" stop-color="#d8cfc2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c2a878" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#c2a878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="700" height="880" fill="url(#bg)"/>
+  <circle cx="350" cy="300" r="240" fill="url(#glow)"/>
+  <rect x="0" y="620" width="700" height="260" fill="#c7bcaa"/>
+  <rect x="0" y="620" width="700" height="7" fill="#b08968"/>
+  <path d="M260 160 a120 120 0 0 1 240 0 z" fill="#b08968"/>
+  <ellipse cx="380" cy="160" rx="120" ry="14" fill="#c2a878"/>
+  <circle cx="380" cy="176" r="12" fill="#e8d5b0"/>
+  <rect x="374" y="188" width="10" height="200" fill="#3a332b"/>
+  <path d="M320 400 h120 l-16 30 h-88 z" fill="#3a332b"/>
+  <rect x="170" y="470" width="360" height="150" rx="24" fill="#3a332b"/>
+  <rect x="192" y="492" width="150" height="60" rx="14" fill="#b08968"/>
+  <rect x="358" y="492" width="150" height="60" rx="14" fill="#c2a878"/>
+  <rect x="170" y="574" width="360" height="50" rx="14" fill="#2c2721"/>
+  <rect x="230" y="624" width="16" height="36" fill="#1f1b16"/>
+  <rect x="454" y="624" width="16" height="36" fill="#1f1b16"/>
+</svg>

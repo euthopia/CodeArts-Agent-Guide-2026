@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Lighting scene">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/>
+      <stop offset="1" stop-color="#e6dfd4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c2a878" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c2a878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="200" cy="270" r="110" fill="url(#glow)"/>
+  <circle cx="400" cy="300" r="95" fill="url(#glow)"/>
+  <path d="M200 60 v110 M400 60 v140" stroke="#3a332b" stroke-width="3"/>
+  <path d="M150 170 h100 l-30 54 h-40 z" fill="#3a332b"/>
+  <ellipse cx="200" cy="226" rx="20" ry="7" fill="#c2a878"/>
+  <circle cx="200" cy="234" r="7" fill="#e8d5b0"/>
+  <path d="M356 200 a44 44 0 0 1 88 0 z" fill="#b08968"/>
+  <ellipse cx="400" cy="200" rx="44" ry="8" fill="#c2a878"/>
+  <circle cx="400" cy="210" r="8" fill="#e8d5b0"/>
+  <path d="M300 330 v-40" stroke="#3a332b" stroke-width="5"/>
+  <path d="M270 290 a30 30 0 0 1 60 0 z" fill="#8a9a7b"/>
+  <rect x="0" y="368" width="600" height="82" fill="#e6dfd4"/>
+  <rect x="0" y="368" width="600" height="5" fill="#d8cfc2"/>
+</svg>

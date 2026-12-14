@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Decor and accents scene">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/>
+      <stop offset="1" stop-color="#e6dfd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <rect x="80" y="150" width="130" height="170" rx="6" fill="#fbf8f2" stroke="#3a332b" stroke-width="4"/>
+  <path d="M96 290 q30 -60 98 -50 v34 q-64 -8 -84 40Z" fill="#c2a878"/>
+  <circle cx="150" cy="200" r="20" fill="#b08968"/>
+  <rect x="150" y="320" width="260" height="12" rx="4" fill="#3a332b"/>
+  <rect x="150" y="332" width="260" height="6" fill="#2c2721"/>
+  <path d="M210 320 v-70 q0 -16 18 -16 q18 0 18 16 v70Z" fill="#b08968"/>
+  <path d="M228 234 q-26 -14 -22 -44 q30 10 22 44Z" fill="#8a9a7b"/>
+  <path d="M228 234 q26 -12 24 -42 q-32 8 -24 42Z" fill="#a7b597"/>
+  <path d="M280 320 v-56 q0 -12 16 -12 q16 0 16 12 v56Z" fill="#c2a878"/>
+  <circle cx="360" cy="286" r="34" fill="#d8cfc2"/>
+  <rect x="344" y="316" width="32" height="6" rx="3" fill="#b08968"/>
+  <rect x="420" y="180" width="100" height="130" rx="6" fill="#fbf8f2" stroke="#3a332b" stroke-width="4"/>
+  <path d="M440 270 q26 -34 60 -20" stroke="#b08968" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="0" y="378" width="600" height="72" fill="#e6dfd4"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Cloud Nine Duvet Set">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f2"/>
+      <stop offset="1" stop-color="#f4efe7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="360" rx="200" ry="22" fill="#e6dfd4"/>
+  <rect x="130" y="230" width="340" height="120" rx="26" fill="#fbf8f2" stroke="#e6dfd4" stroke-width="3"/>
+  <path d="M130 286 q170 46 340 0" stroke="#d8cfc2" stroke-width="4" fill="none"/>
+  <path d="M130 300 q170 46 340 0" stroke="#e6dfd4" stroke-width="3" fill="none"/>
+  <rect x="176" y="196" width="118" height="52" rx="20" fill="#ffffff" stroke="#e6dfd4" stroke-width="3"/>
+  <rect x="306" y="196" width="118" height="52" rx="20" fill="#ffffff" stroke="#e6dfd4" stroke-width="3"/>
+  <path d="M230 236 q40 18 70 -8" stroke="#d8cfc2" stroke-width="3" fill="none"/>
+  <rect x="160" y="248" width="280" height="10" fill="#c2a878" opacity="0.5"/>
+</svg>
